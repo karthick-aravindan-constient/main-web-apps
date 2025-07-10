@@ -57,7 +57,7 @@ const TestimonialsPage = () => {
                 rating: 5,
                 date: 'December 2024',
                 testimonial: 'During the most difficult time of our lives, PITRU KARMA was our guiding light. When my father passed away suddenly, we were completely lost. Their team arrived within 30 minutes of our call and handled everything with such compassion and professionalism. The priest they arranged was knowledgeable and conducted the rituals exactly as per our family traditions. The 13-day ceremony was managed flawlessly, allowing us to focus on our grief and healing. We cannot thank them enough for their support.',
-                image: 'https://images.pexels.com/photos/1191377/pexels-photo-1191377.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop'
+                image: '/About.png'
               },
               {
                 name: 'Rajesh & Priya Sharma',
@@ -66,7 +66,7 @@ const TestimonialsPage = () => {
                 rating: 5,
                 date: 'November 2024',
                 testimonial: 'Being 8,000 miles away when my mother-in-law passed was heartbreaking. PITRU KARMA made it possible for us to participate in all the rituals virtually. The live streaming was crystal clear, and the priest guided us through every step. They even shipped the ritual materials to our home in California. Despite the distance, we felt completely connected to the ceremony. This service is a blessing for NRI families like us.',
-                image: 'https://images.pexels.com/photos/4195342/pexels-photo-4195342.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop'
+                image: '/Remote view.png'
               },
             ].map((testimonial, index) => (
               <div
@@ -266,7 +266,7 @@ const TestimonialsPage = () => {
       </section>
 
       {/* Video Testimonials */}
-      <section className="py-16 bg-white">
+      {/* <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-serif font-bold text-gray-900 mb-4">
@@ -283,21 +283,21 @@ const TestimonialsPage = () => {
                 name: 'Dr. Ravi & Mrs. Shanti',
                 location: 'Doctors, T. Nagar',
                 service: 'Complete Care Package',
-                thumbnail: 'https://images.pexels.com/photos/3881104/pexels-photo-3881104.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop',
+                thumbnail: '/Virtual Pooja.png',
                 duration: '3:45'
               },
               {
                 name: 'Pradeep Family',
                 location: 'Business Family, Adyar',
                 service: 'Premium Care with Live Streaming',
-                thumbnail: 'https://images.pexels.com/photos/1191377/pexels-photo-1191377.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop',
+                thumbnail: '/9th Day.png',
                 duration: '4:20'
               },
               {
                 name: 'Sundar & Kamala',
                 location: 'NRI Family, USA',
                 service: 'Virtual Participation',
-                thumbnail: 'https://images.pexels.com/photos/4195342/pexels-photo-4195342.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop',
+                thumbnail: '/Remote view.png',
                 duration: '5:15'
               },
             ].map((video, index) => (
@@ -333,10 +333,10 @@ const TestimonialsPage = () => {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Statistics */}
-      <section className="py-16 bg-gradient-to-br from-orange-50 to-amber-50">
+      {/* <section className="py-16 bg-gradient-to-br from-orange-50 to-amber-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-serif font-bold text-gray-900 mb-4">
@@ -393,7 +393,7 @@ const TestimonialsPage = () => {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Write a Review CTA */}
       <section className="py-16 bg-gradient-to-r from-saffron-600 to-gold-600">

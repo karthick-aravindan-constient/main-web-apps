@@ -20,7 +20,7 @@ const NRIPage = () => {
             </p>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {/* <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { number: '50+', label: 'Countries Served', sublabel: 'Global reach' },
               { number: '2000+', label: 'NRI Families', sublabel: 'Trust our services' },
@@ -36,7 +36,7 @@ const NRIPage = () => {
                 <div className="text-sm text-gray-600">{stat.sublabel}</div>
               </div>
             ))}
-          </div>
+          </div> */}
         </div>
       </section>
 
@@ -55,8 +55,8 @@ const NRIPage = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {[
               {
-                title: 'Virtual Puja Participation',
-                description: 'Join live ceremonies from anywhere in the world with HD streaming and real-time interaction',
+                title: 'Live Streaming Services',
+                description: 'High-definition live streaming of all rituals with interactive participation features',
                 icon: Video,
                 features: [
                   'HD Live Streaming (1080p)',
@@ -66,7 +66,7 @@ const NRIPage = () => {
                   'Recording for Later Viewing',
                   'Family Room Feature'
                 ],
-                image: 'https://images.pexels.com/photos/4195342/pexels-photo-4195342.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop'
+                image: '/Remote view.png'
               },
               {
                 title: 'Priest Kit Delivery',
@@ -80,7 +80,7 @@ const NRIPage = () => {
                   'Customs Documentation',
                   'Fresh Flowers (where possible)'
                 ],
-                image: 'https://images.pexels.com/photos/1702373/pexels-photo-1702373.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop'
+                image: '/Virtual Pooja kit.png'
               },
               {
                 title: 'Time Zone Coordination',
@@ -94,21 +94,21 @@ const NRIPage = () => {
                   'Holiday Considerations',
                   'Family Availability Sync'
                 ],
-                image: 'https://images.pexels.com/photos/1191377/pexels-photo-1191377.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop'
+                image: '/Global support.png'
               },
               {
                 title: 'Digital Documentation',
                 description: 'Complete digital certificates, reports, and documentation delivered electronically',
                 icon: Globe,
                 features: [
-                  'Digital Certificates',
-                  'Ritual Completion Reports',
-                  'Photo Documentation',
-                  'Video Highlights',
-                  'Astrological Reports',
-                  'Cloud Storage Access'
+                  'Legal Heir Certificates',
+                  'Death Certificates',
+                  'Astrologer reports',
+                  'Medical Insurance assistance',
+                  'Pension assistance',
+                  'Bank Coordination'
                 ],
-                image: 'https://images.pexels.com/photos/3881104/pexels-photo-3881104.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop'
+                image: '/Digital Service.png'
               },
             ].map((service, index) => (
               <div
@@ -234,24 +234,24 @@ const NRIPage = () => {
                 features: ['GST Support', 'Regional Customs', 'Arabic Support', 'Festival Coordination'],
                 timezone: 'GST Compatible'
               },
-              {
-                region: 'Asia Pacific',
-                countries: ['Australia', 'Singapore', 'New Zealand'],
-                features: ['AEST Support', 'Regional Shipping', 'Local Partnerships', 'Holiday Sync'],
-                timezone: 'AEST/SGT Compatible'
-              },
-              {
-                region: 'Southeast Asia',
-                countries: ['Malaysia', 'Thailand', 'Indonesia'],
-                features: ['Local Customs', 'Regional Materials', 'Buddhist Integration', 'Festival Calendar'],
-                timezone: 'ICT/WIB Compatible'
-              },
-              {
-                region: 'Other Regions',
-                countries: ['Contact us for other locations'],
-                features: ['Custom Solutions', 'Special Arrangements', 'Dedicated Support', 'Flexible Timing'],
-                timezone: 'All Timezones'
-              },
+              // {
+              //   region: 'Asia Pacific',
+              //   countries: ['Australia', 'Singapore', 'New Zealand'],
+              //   features: ['AEST Support', 'Regional Shipping', 'Local Partnerships', 'Holiday Sync'],
+              //   timezone: 'AEST/SGT Compatible'
+              // },
+              // {
+              //   region: 'Southeast Asia',
+              //   countries: ['Malaysia', 'Thailand', 'Indonesia'],
+              //   features: ['Local Customs', 'Regional Materials', 'Buddhist Integration', 'Festival Calendar'],
+              //   timezone: 'ICT/WIB Compatible'
+              // },
+              // {
+              //   region: 'Other Regions',
+              //   countries: ['Contact us for other locations'],
+              //   features: ['Custom Solutions', 'Special Arrangements', 'Dedicated Support', 'Flexible Timing'],
+              //   timezone: 'All Timezones'
+              // },
             ].map((region, index) => (
               <div
                 key={index}

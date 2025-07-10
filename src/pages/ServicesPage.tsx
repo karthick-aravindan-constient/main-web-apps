@@ -43,7 +43,7 @@ const ServicesPage = () => {
                   'Documentation Assistance',
                   'Family Coordination'
                 ],
-                image: 'https://images.pexels.com/photos/2280547/pexels-photo-2280547.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop'
+                image: '/Immeadeatite response time.png'
               },
               {
                 title: 'Certified Vedic Rituals',
@@ -57,7 +57,7 @@ const ServicesPage = () => {
                   'Mantra Recitations',
                   'Family Guidance'
                 ],
-                image: 'https://images.pexels.com/photos/3881104/pexels-photo-3881104.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop'
+                image: '/Virtual Pooja.png'
               },
               {
                 title: 'Cremation Services',
@@ -71,7 +71,7 @@ const ServicesPage = () => {
                   'River Immersion Arrangements',
                   'Memorial Setup'
                 ],
-                image: 'https://images.pexels.com/photos/1191377/pexels-photo-1191377.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop'
+                image: '/Creamtion Services.png'
               },
               {
                 title: 'Complete Logistics',
@@ -85,7 +85,7 @@ const ServicesPage = () => {
                   'Venue Arrangements',
                   'Photography/Videography'
                 ],
-                image: 'https://images.pexels.com/photos/1702373/pexels-photo-1702373.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&fit=crop'
+                image: '/Complete logistics.png'
               },
             ].map((service, index) => (
               <div
@@ -97,7 +97,7 @@ const ServicesPage = () => {
                   <img
                     src={service.image}
                     alt={service.title}
-                    className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                    className="w-full h-48 object-cover object-center hover:scale-105 transition-transform duration-300"
                   />
                 </div>
                 <div className="p-8">
@@ -321,7 +321,7 @@ const ServicesPage = () => {
                   </div>
                   <div>
                     <h3 className="text-xl font-semibold text-gray-900">{service.title}</h3>
-                    <p className="text-saffron-600 font-medium">{service.price}</p>
+                    {/* <p className="text-saffron-600 font-medium">{service.price}</p> */}
                   </div>
                 </div>
                 <p className="text-gray-600 mb-6">{service.description}</p>
@@ -351,7 +351,7 @@ const ServicesPage = () => {
           <div className="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
             <button className="inline-flex items-center px-8 py-4 bg-white text-saffron-700 font-semibold rounded-lg hover:bg-orange-50 transition-all duration-200 shadow-lg">
               <Phone className="mr-2 w-5 h-5" />
-              Emergency: +91 98765 43210
+              Emergency: +91 6381 928 351
             </button>
             <button className="inline-flex items-center px-8 py-4 bg-green-600 text-white font-semibold rounded-lg hover:bg-green-700 transition-all duration-200 shadow-lg">
               <Users className="mr-2 w-5 h-5" />

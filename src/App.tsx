@@ -14,8 +14,6 @@ import ContactPage from './pages/ContactPage';
 import TestimonialsPage from './pages/TestimonialsPage';
 import BlogPage from './pages/BlogPage';
 import BlogPostPage from './pages/BlogPostPage';
-import VendorRegistrationPage from './pages/VendorRegistrationPage';
-import AdminPortalPage from './pages/AdminPortalPage';
 
 function App() {
   return (
@@ -35,8 +33,6 @@ function App() {
             <Route path="/testimonials" element={<TestimonialsPage />} />
             <Route path="/blog" element={<BlogPage />} />
             <Route path="/blog/:slug" element={<BlogPostPage />} />
-            <Route path="/vendor-registration" element={<VendorRegistrationPage />} />
-            <Route path="/admin" element={<AdminPortalPage />} />
           </Routes>
         </main>
         <Footer />

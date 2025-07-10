@@ -134,52 +134,28 @@ const PricingPage = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               {
-                ritual: '9th Day Ceremony',
+                ritual: '9th to 12th Day Ceremony',
                 price: '₹8,000',
                 duration: '2-3 hours',
-                includes: ['Priest services', 'Ritual materials', 'Basic catering', 'Documentation']
+                includes: ['Priest services', 'Brahmnatham', 'Materials', 'Food for  peoples']
               },
               {
-                ritual: '13th Day Ceremony',
+                ritual: '13th Day Subaswegaram',
                 price: '₹12,000',
-                duration: '3-4 hours',
-                includes: ['Senior priest', 'Complete materials', 'Catering for 30', 'Photography']
-              },
-              {
-                ritual: '41st Day Puja',
-                price: '₹6,000',
-                duration: '2 hours',
-                includes: ['Priest services', 'Puja materials', 'Prasadam', 'Certificate']
-              },
-              {
-                ritual: '90th Day Ceremony',
-                price: '₹6,000',
-                duration: '2 hours',
-                includes: ['Priest services', 'Ritual items', 'Basic offerings', 'Documentation']
-              },
-              {
-                ritual: 'Annual Shraddha',
-                price: '₹10,000',
                 duration: '3 hours',
-                includes: ['Expert priest', 'Premium materials', 'Catering for 25', 'Memorial setup']
+                includes: ['Materials', 'Dry fruits', 'Vadiyar materials', 'Four Veda Paryana Goshti', 'Catering for 30 People', 'Masiyams']
               },
               {
-                ritual: 'Pitru Paksha Special',
-                price: '₹15,000',
-                duration: '4 hours',
-                includes: ['Multiple priests', 'Elaborate setup', 'Full catering', 'Live streaming']
+                ritual: 'Masiyams',
+                price: '₹6,000',
+                duration: '2-3 Hours',
+                includes: ['Catering', 'Vadiyar support', '2 Brahmnathams']
               },
               {
-                ritual: 'Dosha Nivaran',
-                price: '₹20,000',
-                duration: '5 hours',
-                includes: ['Astrologer consultation', 'Special rituals', 'Premium materials', 'Report']
-              },
-              {
-                ritual: 'Custom Ceremony',
-                price: 'Quote on Request',
-                duration: 'Variable',
-                includes: ['Personalized planning', 'Custom arrangements', 'Flexible pricing', 'Full support']
+                ritual: 'Varshabdeegam',
+                price: '₹10,000',
+                duration: '9th to 12th day Kariyams',
+                includes: ['All of Subham', 'Catering for 30', 'Gaya shradham Package',  'Flights from Major Metros', 'Gaya Shradam for two', 'Etc']
               },
             ].map((ritual, index) => (
               <div
@@ -188,7 +164,7 @@ const PricingPage = () => {
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <h3 className="text-lg font-bold text-gray-900 mb-2">{ritual.ritual}</h3>
-                <div className="text-2xl font-bold text-saffron-600 mb-2">{ritual.price}</div>
+                {/* <div className="text-2xl font-bold text-saffron-600 mb-2">{ritual.price}</div> */}
                 <div className="text-sm text-gray-600 mb-4">Duration: {ritual.duration}</div>
                 <div className="space-y-2">
                   {ritual.includes.map((item, idx) => (
@@ -308,45 +284,46 @@ const PricingPage = () => {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               {
-                plan: 'Essential Annual',
-                price: '₹12,000',
+                plan: 'Essential Care',
+                price: '₹15,000',
                 savings: '20% OFF',
-                description: 'Perfect for individuals and small families',
+                description: 'Basic immediate response and cremation services',
                 features: [
-                  'Annual Shraddha included',
-                  'Automated reminders',
+                  'Body preparation assistance',
+                  'Transportation to crematorium',
+                  'Basic cremation arrangements and slots booking',
+                  'Death certificate assistance',
                   'Basic ritual materials',
-                  'Email & SMS support',
-                  'Digital certificates'
+                  'Family coordination support'
                 ]
               },
               {
-                plan: 'Premium Annual',
-                price: '₹25,000',
+                plan: 'Complete Care',
+                price: '₹40,000',
                 savings: '30% OFF',
-                description: 'Comprehensive care for extended families',
+                description: 'Comprehensive service with traditional rituals',
                 features: [
-                  'All Essential features',
-                  'Up to 5 family members',
-                  'Live streaming services',
-                  'Priority priest booking',
-                  'Astrology consultations',
-                  '24/7 support'
+                  'All Essential Care services',
+                  'Certified Vedic priest for performing last rights',
+                  'Complete ritual materials',
+                  'Catering for 30 people',
+                  'Assistance for rest of the rituals'
+                  
                 ],
                 popular: true
               },
               {
-                plan: 'Elite Annual',
-                price: '₹50,000',
+                plan: 'Premium Care',
+                price: '₹65,000',
                 savings: '35% OFF',
-                description: 'Complete spiritual care for large families',
+                description: 'Luxury service with premium arrangements',
                 features: [
-                  'All Premium features',
-                  'Unlimited family members',
-                  'Dedicated relationship manager',
-                  'Multi-location services',
-                  'Custom ritual planning',
-                  'International coordination'
+                  'All Complete Care services',
+                  'Luxury transportation',
+                  'Professional photography',
+                  'Live streaming service',
+                  'Dedicated RM for family support',
+                  'Post-ceremony follow-up for Masiyams and Annual kariyams'
                 ]
               },
             ].map((plan, index) => (
@@ -490,7 +467,7 @@ const PricingPage = () => {
           <div className="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
             <button className="inline-flex items-center px-8 py-4 bg-white text-saffron-700 font-semibold rounded-lg hover:bg-orange-50 transition-all duration-200 shadow-lg">
               <Phone className="mr-2 w-5 h-5" />
-              Get Custom Quote
+              +91 6381 928 351
             </button>
             <button className="inline-flex items-center px-8 py-4 bg-transparent border-2 border-white text-white font-semibold rounded-lg hover:bg-white hover:text-saffron-700 transition-all duration-200">
               <Calendar className="mr-2 w-5 h-5" />

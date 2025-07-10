@@ -17,7 +17,6 @@ const Navigation = () => {
     { name: 'Testimonials', path: '/testimonials' },
     { name: 'Blog', path: '/blog' },
     // { name: 'Contact', path: '/contact' },
-    { name: 'Join Network', path: '/vendor-registration' },
   ];
 
   
@@ -47,8 +46,6 @@ const Navigation = () => {
                 className={`px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 ${
                   location.pathname === item.path
                     ? 'bg-saffron-100 text-saffron-800'
-                    : item.name === 'Join Network'
-                    ? 'text-saffron-700 hover:bg-saffron-50 hover:text-saffron-800 border border-saffron-200'
                     : 'text-gray-700 hover:bg-saffron-50 hover:text-saffron-700'
                 }`}
               >
@@ -91,8 +88,6 @@ const Navigation = () => {
                   className={`block px-3 py-2 rounded-md text-base font-medium transition-colors duration-200 ${
                     location.pathname === item.path
                       ? 'bg-saffron-100 text-saffron-800'
-                      : item.name === 'Join Network'
-                      ? 'text-saffron-700 hover:bg-saffron-50 hover:text-saffron-800 border border-saffron-200'
                       : 'text-gray-700 hover:bg-saffron-50 hover:text-saffron-700'
                   }`}
                 >

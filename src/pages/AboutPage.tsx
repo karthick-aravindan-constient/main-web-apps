@@ -29,30 +29,40 @@ const AboutPage = () => {
               <h2 className="text-3xl font-serif font-bold text-gray-900 mb-6">Our Founding Story</h2>
               <div className="space-y-4 text-gray-700 leading-relaxed">
                 <p>
-                  PITRU KARMA was born from a deeply personal experience - the realization that in our 
-                  most vulnerable moments, families need more than just service; they need compassion, 
+                  Pitru Karma was founded by Srikanth Rengarajan- With 29+ Years of Business 
+                  Leadership and corporate experience across India, Middle East & Asia-Pacific, 
+                  he is passionate about leveraging technology to drive this new venture with 
+                  compassion. He has strong capability in understanding customer pain points and 
+                  crafting tailored, high-impact solutions.
+                </p>
+                <p>
+                  He founded PITRU KARMA from a deeply personal experience - 
+                  the realization that in our most vulnerable moments, 
+                  families need more than just service; they need compassion, 
                   cultural understanding, and spiritual guidance.
                 </p>
                 <p>
-                  Founded in Chennai with the vision of bridging traditional Hindu rituals with modern 
-                  convenience, we have become the trusted partner for thousands of families across 
-                  India and the global Hindu diaspora.
+                  Founded in Chennai with the vision of bridging traditional 
+                  Hindu rituals with modern convenience, we have become the
+                  trusted partner for thousands of families across India and
+                   the global Hindu diaspora.
                 </p>
                 <p>
-                  Our name, PITRU KARMA, reflects our core belief - that serving the departed and 
-                  their families is not just a profession, but a sacred duty that connects us to 
-                  the eternal cycle of life, death, and spiritual liberation.
+                  Our name, PITRU KARMA, reflects our core belief - that serving
+                   the departed and their families is not just a profession, 
+                   but a sacred duty that connects us to the eternal cycle of
+                    life, death, and spiritual liberation.
                 </p>
                 <p>
-                  Today, we stand as Chennai's most trusted after-death care service, serving families 
-                  with the same devotion we would offer our own loved ones.
+                  Today, we stand as Chennai's most trusted after-death care
+                  service, serving families with the same devotion we would offer our own loved ones.
                 </p>
               </div>
             </div>
             <div className="animate-slide-up">
               <div className="relative">
                 <img
-                  src="https://images.pexels.com/photos/3881104/pexels-photo-3881104.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&fit=crop"
+                  src="/Vishnu Padam.jpg"
                   alt="Traditional Hindu ritual"
                   className="w-full h-96 object-cover rounded-xl shadow-lg"
                 />
@@ -198,31 +208,7 @@ const AboutPage = () => {
         </div>
       </section>
 
-      {/* Recognition */}
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-serif font-bold text-gray-900 mb-8">
-            Recognition & Trust
-          </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="p-6">
-              <div className="text-4xl font-bold text-gold-600 mb-2">4.9/5</div>
-              <div className="text-lg font-semibold text-gray-900">Customer Rating</div>
-              <div className="text-gray-600">Based on 2000+ reviews</div>
-            </div>
-            <div className="p-6">
-              <div className="text-4xl font-bold text-saffron-600 mb-2">5000+</div>
-              <div className="text-lg font-semibold text-gray-900">Families Served</div>
-              <div className="text-gray-600">Since our inception</div>
-            </div>
-            <div className="p-6">
-              <div className="text-4xl font-bold text-green-600 mb-2">100%</div>
-              <div className="text-lg font-semibold text-gray-900">Ritual Authenticity</div>
-              <div className="text-gray-600">Certified by temple authorities</div>
-            </div>
-          </div>
-        </div>
-      </section>
+      
     </div>
   );
 };

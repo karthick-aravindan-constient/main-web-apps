@@ -46,11 +46,11 @@ const ContactPage = () => {
             <h2 className="text-2xl lg:text-3xl font-bold mb-4">Emergency? Call Immediately</h2>
             <div className="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8">
               <a
-                href="tel:+919876543210"
-                className="inline-flex items-center px-8 py-4 bg-white text-red-600 font-bold rounded-lg hover:bg-red-50 transition-all duration-200 shadow-lg text-lg"
+                href="tel:+916381928351"
+                className="inline-flex items-center px-6 py-3 bg-red-600 text-white font-semibold rounded-lg hover:bg-red-700 transition-colors duration-200"
               >
                 <Phone className="mr-3 w-6 h-6" />
-                +91 98765 43210
+                +91 6381 928 351
               </a>
               <a
                 href="#whatsapp"
@@ -60,7 +60,7 @@ const ContactPage = () => {
                 WhatsApp Now
               </a>
             </div>
-            <p className="mt-4 text-red-100">Available 24/7 - We respond within 15 minutes</p>
+            <p className="mt-4 text-red-100">We respond within 15 minutes</p>
           </div>
         </div>
       </section>
@@ -83,7 +83,7 @@ const ContactPage = () => {
                     <h3 className="text-lg font-semibold text-gray-900 mb-1">24/7 Emergency Helpline</h3>
                     <p className="text-gray-600 mb-2">Immediate response for urgent situations</p>
                     <div className="space-y-1">
-                      <p className="font-semibold text-green-600">+91 98765 43210</p>
+                      <p className="font-semibold text-green-600">+91 6381 928 351</p>
                       <p className="text-gray-500 text-sm">Tamil, English, Telugu, Kannada</p>
                     </div>
                   </div>
@@ -97,7 +97,7 @@ const ContactPage = () => {
                   <div>
                     <h3 className="text-lg font-semibold text-gray-900 mb-1">WhatsApp Support</h3>
                     <p className="text-gray-600 mb-2">Quick queries and booking assistance</p>
-                    <p className="font-semibold text-green-600">+91 98765 43210</p>
+                    <p className="font-semibold text-green-600">+91 6381 928 351</p>
                   </div>
                 </div>
 
@@ -176,7 +176,7 @@ const ContactPage = () => {
                         onChange={handleChange}
                         required
                         className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-saffron-500 focus:border-saffron-500 transition-colors duration-200"
-                        placeholder="+91 98765 43210"
+                        placeholder="+91 6381 928 351"
                       />
                     </div>
                   </div>

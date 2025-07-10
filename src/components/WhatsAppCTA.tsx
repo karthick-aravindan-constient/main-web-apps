@@ -12,7 +12,7 @@ const WhatsAppCTA: React.FC<WhatsAppCTAProps> = ({
   className = "",
   children
 }) => {
-  const whatsappNumber = import.meta.env.VITE_WHATSAPP_NUMBER || "919876543210";
+  const whatsappNumber = import.meta.env.VITE_WHATSAPP_NUMBER || "916381928351";
   
   const handleWhatsAppClick = () => {
     const encodedMessage = encodeURIComponent(message);

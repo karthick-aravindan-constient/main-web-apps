@@ -134,7 +134,7 @@ const BlogPostPage = () => {
     readTime: '15 min read',
     views: '12.5K',
     category: 'Complete Guides',
-    image: 'https://images.pexels.com/photos/3881104/pexels-photo-3881104.jpeg?auto=compress&cs=tinysrgb&w=1200&h=600&fit=crop',
+    image: '/Virtual Pooja.png',
     tags: ['Antyesti', 'Shraddha', 'Hindu Rituals', 'After-Death', 'Vedic Traditions', 'Spiritual Guidance'],
     excerpt: 'A comprehensive journey through the sacred Hindu funeral rites, from the moment of death to annual remembrance ceremonies. Understanding the spiritual significance of each ritual, the role of family members, and the path to moksha.'
   };
@@ -143,19 +143,19 @@ const BlogPostPage = () => {
     {
       title: 'Shraddha Ceremony: Honoring Ancestors with Sacred Offerings',
       slug: 'shraddha-ceremony-honoring-ancestors',
-      image: 'https://images.pexels.com/photos/1191377/pexels-photo-1191377.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop',
+      image: '/9th Day.png',
       readTime: '12 min read'
     },
     {
       title: 'Pitru Paksha: Sacred Fortnight for Ancestral Worship',
       slug: 'pitru-paksha-ancestral-worship',
-      image: 'https://images.pexels.com/photos/4040567/pexels-photo-4040567.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop',
+      image: '/Astrolgy support.png',
       readTime: '10 min read'
     },
     {
       title: 'Trayodashi: The 13th Day Ceremony Explained',
       slug: 'trayodashi-13th-day-ceremony',
-      image: 'https://images.pexels.com/photos/289586/pexels-photo-289586.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop',
+      image: '/9th Day- 1.png',
       readTime: '8 min read'
     }
   ];

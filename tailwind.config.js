@@ -1,6 +1,9 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
   theme: {
     extend: {
       colors: {
@@ -15,7 +18,6 @@ export default {
           700: '#c2410c',
           800: '#9a3412',
           900: '#7c2d12',
-          950: '#FF9933',
         },
         gold: {
           50: '#fffbeb',
@@ -28,18 +30,10 @@ export default {
           700: '#b45309',
           800: '#92400e',
           900: '#78350f',
-          950: '#FFD700',
         },
-        sacred: {
-          orange: '#FF9933',
-          gold: '#FFD700',
-          cream: '#FFF8DC',
-          brown: '#8B4513',
-        }
       },
       fontFamily: {
-        'serif': ['Noto Serif', 'serif'],
-        'sans': ['Inter', 'sans-serif'],
+        serif: ['Playfair Display', 'serif'],
       },
       animation: {
         'fade-in': 'fadeIn 0.5s ease-in-out',
@@ -56,11 +50,15 @@ export default {
           '100%': { transform: 'translateY(0)', opacity: '1' },
         },
         glow: {
-          '0%': { boxShadow: '0 0 20px rgba(255, 153, 51, 0.3)' },
-          '100%': { boxShadow: '0 0 30px rgba(255, 153, 51, 0.6)' },
-        }
-      }
+          '0%': { boxShadow: '0 0 5px rgba(234, 88, 12, 0.5)' },
+          '100%': { boxShadow: '0 0 20px rgba(234, 88, 12, 0.8)' },
+        },
+      },
+      spacing: {
+        'image-w': '400px',
+        'image-h': '300px',
+      },
     },
   },
   plugins: [],
-};
+}

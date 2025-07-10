@@ -8,7 +8,7 @@ const HomePage = () => {
     <div className="animate-fade-in pt-20">
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-saffron-50 via-orange-50 to-amber-50 py-20 lg:py-32 overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://images.pexels.com/photos/1191377/pexels-photo-1191377.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&fit=crop')] bg-cover bg-center opacity-10"></div>
+        {/* <div className="absolute inset-0 bg-[url('/About.png')] bg-cover bg-center opacity-10"></div> */}
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="animate-slide-up">
@@ -42,13 +42,13 @@ const HomePage = () => {
                   <span className="mr-2">Book Ritual</span>
                   <ArrowRight className="w-5 h-5" />
                 </WhatsAppCTA>
-                <Link
+                {/* <Link
                   to="/contact"
                   className="inline-flex items-center px-8 py-4 bg-white text-saffron-700 font-semibold rounded-lg border-2 border-saffron-600 hover:bg-saffron-50 transition-all duration-200 shadow-lg"
                 >
                   <Phone className="mr-2 w-5 h-5" />
                   Talk to Us
-                </Link>
+                </Link> */}
                 <Link
                   to="/pricing"
                   className="inline-flex items-center px-8 py-4 bg-transparent text-saffron-700 font-semibold rounded-lg border-2 border-saffron-300 hover:bg-saffron-50 transition-all duration-200"
@@ -62,42 +62,21 @@ const HomePage = () => {
                 <img
                   src="/hero page.jpg"
                   alt="Traditional Hindu rituals"
-                  className="w-full h-96 lg:h-[500px] object-cover"
+                  className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-saffron-900/30 to-transparent"></div>
               </div>
-              <div className="absolute -bottom-6 -left-6 bg-white p-4 rounded-lg shadow-lg">
+              {/* <div className="absolute -bottom-6 -left-6 bg-white p-4 rounded-lg shadow-lg">
                 <div className="flex items-center space-x-2">
                   <Clock className="w-5 h-5 text-green-600" />
-                  <span className="text-sm font-semibold text-gray-800">24/7 Available</span>
+                  <span className="text-sm font-semibold text-gray-800">e</span>
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
       </section>
 
-      {/* Trust Indicators */}
-      <section className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
-            {[
-              { icon: Users, label: '5000+', sublabel: 'Families Served' },
-              { icon: Star, label: '4.9/5', sublabel: 'Customer Rating' },
-              { icon: Clock, label: '24/7', sublabel: 'Emergency Support' },
-              { icon: Shield, label: '15+', sublabel: 'Years Experience' },
-            ].map((stat, index) => (
-              <div key={index} className="text-center animate-slide-up" style={{ animationDelay: `${index * 0.1}s` }}>
-                <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-saffron-100 to-gold-100 rounded-full mb-4">
-                  <stat.icon className="w-8 h-8 text-saffron-600" />
-                </div>
-                <div className="text-2xl font-bold text-gray-900">{stat.label}</div>
-                <div className="text-sm text-gray-600">{stat.sublabel}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* Services Overview */}
       <section className="py-20 bg-gradient-to-br from-orange-50 to-amber-50">
@@ -116,37 +95,37 @@ const HomePage = () => {
               {
                 title: 'Immediate Response',
                 description: 'Professional body preparation and emergency response team available 24/7',
-                image: 'https://images.pexels.com/photos/2280547/pexels-photo-2280547.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop',
+                image: '/Immeadeatite response time.png',
                 features: ['24/7 Emergency Team', 'Body Preparation', 'Transportation']
               },
               {
                 title: 'Vedic Rituals',
                 description: 'Certified priests conducting authentic rituals in Tamil, Telugu, Kannada traditions',
-                image: 'https://images.pexels.com/photos/3881104/pexels-photo-3881104.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop',
+                image: '/Virtual Pooja.png',
                 features: ['Certified Priests', 'Multi-language', 'Traditional Authentic']
               },
               {
                 title: 'NRI Services',
                 description: 'Virtual participation and international support for families worldwide',
-                image: 'https://images.pexels.com/photos/4195342/pexels-photo-4195342.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop',
+                image: '/Remote view.png',
                 features: ['Live Streaming', 'Virtual Participation', 'Global Support']
               },
               {
                 title: 'Post-Death Rituals',
                 description: 'Complete management of 9th to 13th day, 41st, 90th, and annual Shraddha',
-                image: 'https://images.pexels.com/photos/1191377/pexels-photo-1191377.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop',
+                image: '/9th Day.png',
                 features: ['Shraddha Services', 'Annual Reminders', 'Complete Management']
               },
               {
                 title: 'Astrology Consultation',
                 description: 'Expert guidance on Pitru Dosha, karma clearing, and spiritual remedies',
-                image: 'https://images.pexels.com/photos/4040567/pexels-photo-4040567.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop',
+                image: '/Astrolgy support.png',
                 features: ['Pitru Dosha Analysis', 'Karma Clearing', 'Spiritual Remedies']
               },
               {
                 title: 'Subscription Plans',
                 description: 'Annual packages with reminders and prepaid services for peace of mind',
-                image: 'https://images.pexels.com/photos/289586/pexels-photo-289586.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop',
+                image: '/Complete logistics.png',
                 features: ['Annual Plans', 'Automatic Reminders', 'Prepaid Benefits']
               },
             ].map((service, index) => (
@@ -155,11 +134,12 @@ const HomePage = () => {
                 className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 animate-slide-up"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
-                <div className="h-48 overflow-hidden">
+                <div className="overflow-hidden bg-white flex items-center justify-center" style={{height: '220px'}}>
                   <img
                     src={service.image}
                     alt={service.title}
-                    className="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                    className="w-full h-auto object-contain object-center "
+                    // style={{maxHeight: '200px'}}
                   />
                 </div>
                 <div className="p-6">
@@ -202,7 +182,7 @@ const HomePage = () => {
           <div className="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
             <button className="inline-flex items-center px-8 py-4 bg-white text-saffron-700 font-semibold rounded-lg hover:bg-orange-50 transition-all duration-200 shadow-lg">
               <Phone className="mr-2 w-5 h-5" />
-              Call Emergency: +91 98765 43210
+              Emergency: +91 6381 928 351
             </button>
             <WhatsAppCTA className="inline-flex items-center px-8 py-4 bg-green-600 text-white font-semibold rounded-lg hover:bg-green-700 transition-all duration-200 shadow-lg">
               <MessageCircle className="mr-2 w-5 h-5" />

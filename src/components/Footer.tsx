@@ -71,7 +71,7 @@ const Footer = () => {
                 <Phone size={16} className="text-green-400" />
                 <div>
                   <p className="text-orange-200">24/7 Emergency</p>
-                  <p className="font-semibold">+91 98765 43210</p>
+                  <p className="font-semibold">+91 6381 928 351</p>
                 </div>
               </div>
               <div className="flex items-center space-x-3">
