@@ -1,7 +1,16 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Clock, Users, Video, Calendar, Star, MapPin, Phone, Heart } from 'lucide-react';
 
+type CoreService = {
+  title: string;
+  description: string;
+  image: string;
+  features: string[];
+  icon: any;
+};
+
 const ServicesPage = () => {
+  const [selectedCoreService, setSelectedCoreService] = useState<CoreService | null>(null);
   return (
     <div className="animate-fade-in">
       {/* Hero Section */}
@@ -90,8 +99,9 @@ const ServicesPage = () => {
             ].map((service, index) => (
               <div
                 key={index}
-                className="bg-gradient-to-br from-white to-orange-50 rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 animate-slide-up"
+                className="bg-gradient-to-br from-white to-orange-50 rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 animate-slide-up cursor-pointer"
                 style={{ animationDelay: `${index * 0.1}s` }}
+                onClick={() => setSelectedCoreService(service)}
               >
                 <div className="h-48 overflow-hidden">
                   <img
@@ -120,6 +130,37 @@ const ServicesPage = () => {
               </div>
             ))}
           </div>
+          {/* Modal Popup for Core Offerings */}
+          {selectedCoreService && (
+            <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-60">
+              <div className="bg-white rounded-xl shadow-2xl max-w-lg w-full p-6 relative animate-fade-in">
+                <button
+                  className="absolute top-4 right-4 text-gray-500 hover:text-saffron-700 text-2xl font-bold"
+                  onClick={() => setSelectedCoreService(null)}
+                  aria-label="Close"
+                >
+                  &times;
+                </button>
+                <div className="flex flex-col items-center">
+                  <img
+                    src={selectedCoreService.image}
+                    alt={selectedCoreService.title}
+                    className="w-full max-w-xs h-auto object-contain rounded-lg mb-4"
+                  />
+                  <h3 className="text-2xl font-bold text-saffron-700 mb-2">{selectedCoreService.title}</h3>
+                  <p className="text-gray-700 mb-4 text-center">{selectedCoreService.description}</p>
+                  <ul className="space-y-2 mb-2">
+                    {selectedCoreService.features.map((feature, idx) => (
+                      <li key={idx} className="flex items-center text-gray-700">
+                        <div className="w-2 h-2 bg-saffron-400 rounded-full mr-3"></div>
+                        {feature}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
@@ -144,33 +185,34 @@ const ServicesPage = () => {
                 duration: '2-3 hours'
               },
               {
-                day: '13th Day',
-                ritual: 'Trayodashi',
-                description: 'Final purification ceremony completing the primary mourning period',
-                duration: '3-4 hours'
+                day: '10th Day',
+                ritual: 'Pangali Tharpanam ',
+                description: 'Nithyavidhi Prabhudabali Visarjanam Shanti Homam Ananda Homam',
+                duration: '4-5 hours'
               },
               {
-                day: '41st Day',
+                day: '11th Day',
                 ritual: 'Ekoddishta',
-                description: 'Special puja for the departed soul\'s spiritual progress',
+                description: 'Athma Taking Sukshma Sariram and preparing for its journey Adhiya Masigam Annam Samarpithal',
                 duration: '2 hours'
               },
               {
-                day: '90th Day',
-                ritual: 'Trimasa Shraddha',
-                description: 'Quarterly remembrance and blessing ceremony',
-                duration: '2 hours'
-              },
-              {
-                day: '1st Year',
-                ritual: 'Varshik Shraddha',
-                description: 'Annual memorial establishing the ongoing spiritual connection',
+                day: '12th Day',
+                ritual: 'Sapindikaranam',
+                description: 'Pratham To Pitru. Joining the ancestors Shradham ',
                 duration: '3-4 hours'
               },
               {
-                day: 'Annual',
-                ritual: 'Tithi Shraddha',
-                description: 'Yearly remembrance on the death anniversary',
+                day: '13th Day',
+                ritual: 'Gruha Alangaram',
+                description: 'Eiyal Goshti Sevagalam SharmaSlokam Sampardhya Bashnam',
+                duration: '3-4 hours'
+              },
+             
+              {
+                day: 'Masiyams',
+                ritual: 'Monthly Shradham ',
+                description: 'Performing masiyams on the departed souls monthly thithi',
                 duration: '2-3 hours'
               },
               {
@@ -180,10 +222,10 @@ const ServicesPage = () => {
                 duration: 'Multi-day'
               },
               {
-                day: 'Special',
+                day: 'Varshabdegam',
                 ritual: 'Dosha Nivaran',
-                description: 'Remedial rituals for Pitru Dosha and karmic cleansing',
-                duration: '4-5 hours'
+                description: 'Repeat of all rituals from 9th to 13th day ',
+                duration: '2-4 hours for four days'
               },
             ].map((ritual, index) => (
               <div

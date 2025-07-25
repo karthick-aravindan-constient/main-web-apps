@@ -73,6 +73,28 @@ const AboutPage = () => {
         </div>
       </section>
 
+      {/* Soul's Final Journey Story - New Full Width Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="animate-slide-up text-center">
+            <h3 className="text-2xl font-serif font-semibold text-saffron-800 mb-4">A Soul’s Final Journey – A Compassionate Story</h3>
+            <p className="mb-4 text-gray-700 leading-relaxed">
+              Lakshmi Narayanaswami, an ardent devotee of Saranpani Perumal Kumbakonam, dedicated his life to the service of the Lord and the temple, even constructing the temple's magnificent Rajagopuram. Despite his devotion, he was childless and worried about who would perform his last rites. According to Hindu scriptures, a person without an heir to perform their final rites faces a difficult afterlife. However, Lord Sarangapani, out of his immense mercy for his devotee, intervened.
+            </p>
+            <p className="mb-8 text-gray-700 leading-relaxed">
+              The story goes that when Lakshmi Narayanaswami passed away on a Deepavali (Diwali) day, the Lord himself appeared as an unknown Brahmin and performed the necessary rituals. The next day, temple priests observed the Lord in wet clothes and with his sacred thread shifted to the right shoulder, the traditional manner for performing death rituals, confirming the miraculous event.
+            </p>
+            <div className="flex justify-center">
+              <img
+                src="/public/Sarangapani_Perumal_last_rites.png"
+                alt="Sarangapani Perumal performing last rites for Lakshmi Narayanaswami"
+                className="w-full max-w-md h-auto object-cover rounded-xl shadow-lg border border-saffron-200"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Our Values */}
       <section className="py-16 bg-gradient-to-br from-orange-50 to-amber-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

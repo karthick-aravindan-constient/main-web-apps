@@ -1,9 +1,56 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Phone, Calendar, Users, Heart, Star, Clock, Shield, MessageCircle } from 'lucide-react';
 import WhatsAppCTA from '../components/WhatsAppCTA';
 
+type Service = {
+  title: string;
+  description: string;
+  image: string;
+  features: string[];
+};
+
 const HomePage = () => {
+  const [selectedService, setSelectedService] = useState<Service | null>(null);
+  const services = [
+    {
+      title: 'Immediate Response',
+      description: 'Professional body preparation and emergency response team available 24/7',
+      image: '/Immeadeatite response time.png',
+      features: ['24/7 Emergency Team', 'Body Preparation', 'Transportation']
+    },
+    {
+      title: 'Vedic Rituals',
+      description: 'Certified priests conducting authentic rituals in Tamil, Telugu, Kannada traditions',
+      image: '/vedic_rituals_fire.png',
+      features: ['Certified Priests', 'Multi-language', 'Traditional Authentic']
+    },
+    {
+      title: 'NRI Services',
+      description: 'Virtual participation and international support for families worldwide',
+      image: '/Remote view.png',
+      features: ['Live Streaming', 'Virtual Participation', 'Global Support']
+    },
+    {
+      title: 'Post-Death Rituals',
+      description: 'Complete management of 9th to 13th day, 41st, 90th, and annual Shraddha',
+      image: '/9th Day.png',
+      features: ['Shraddha Services', 'Annual Reminders', 'Complete Management']
+    },
+    {
+      title: 'Astrology Consultation',
+      description: 'Expert guidance on Pitru Dosha, karma clearing, and spiritual remedies',
+      image: '/Astrolgy support.png',
+      features: ['Pitru Dosha Analysis', 'Karma Clearing', 'Spiritual Remedies']
+    },
+    {
+      title: 'Subscription Plans',
+      description: 'Annual packages with reminders and prepaid services for peace of mind',
+      image: '/Complete logistics.png',
+      features: ['Annual Plans', 'Automatic Reminders', 'Prepaid Benefits']
+    },
+  ];
+
   return (
     <div className="animate-fade-in pt-20">
       {/* Hero Section */}
@@ -91,55 +138,18 @@ const HomePage = () => {
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[
-              {
-                title: 'Immediate Response',
-                description: 'Professional body preparation and emergency response team available 24/7',
-                image: '/Immeadeatite response time.png',
-                features: ['24/7 Emergency Team', 'Body Preparation', 'Transportation']
-              },
-              {
-                title: 'Vedic Rituals',
-                description: 'Certified priests conducting authentic rituals in Tamil, Telugu, Kannada traditions',
-                image: '/Virtual Pooja.png',
-                features: ['Certified Priests', 'Multi-language', 'Traditional Authentic']
-              },
-              {
-                title: 'NRI Services',
-                description: 'Virtual participation and international support for families worldwide',
-                image: '/Remote view.png',
-                features: ['Live Streaming', 'Virtual Participation', 'Global Support']
-              },
-              {
-                title: 'Post-Death Rituals',
-                description: 'Complete management of 9th to 13th day, 41st, 90th, and annual Shraddha',
-                image: '/9th Day.png',
-                features: ['Shraddha Services', 'Annual Reminders', 'Complete Management']
-              },
-              {
-                title: 'Astrology Consultation',
-                description: 'Expert guidance on Pitru Dosha, karma clearing, and spiritual remedies',
-                image: '/Astrolgy support.png',
-                features: ['Pitru Dosha Analysis', 'Karma Clearing', 'Spiritual Remedies']
-              },
-              {
-                title: 'Subscription Plans',
-                description: 'Annual packages with reminders and prepaid services for peace of mind',
-                image: '/Complete logistics.png',
-                features: ['Annual Plans', 'Automatic Reminders', 'Prepaid Benefits']
-              },
-            ].map((service, index) => (
+            {services.map((service, index) => (
               <div
                 key={index}
-                className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 animate-slide-up"
+                className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 animate-slide-up cursor-pointer"
                 style={{ animationDelay: `${index * 0.1}s` }}
+                onClick={() => setSelectedService(service)}
               >
                 <div className="overflow-hidden bg-white flex items-center justify-center" style={{height: '220px'}}>
                   <img
                     src={service.image}
                     alt={service.title}
                     className="w-full h-auto object-contain object-center "
-                    // style={{maxHeight: '200px'}}
                   />
                 </div>
                 <div className="p-6">
@@ -157,6 +167,37 @@ const HomePage = () => {
               </div>
             ))}
           </div>
+          {/* Modal Popup */}
+          {selectedService && (
+            <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-60">
+              <div className="bg-white rounded-xl shadow-2xl max-w-lg w-full p-6 relative animate-fade-in">
+                <button
+                  className="absolute top-4 right-4 text-gray-500 hover:text-saffron-700 text-2xl font-bold"
+                  onClick={() => setSelectedService(null)}
+                  aria-label="Close"
+                >
+                  &times;
+                </button>
+                <div className="flex flex-col items-center">
+                  <img
+                    src={selectedService.image}
+                    alt={selectedService.title}
+                    className="w-full max-w-xs h-auto object-contain rounded-lg mb-4"
+                  />
+                  <h3 className="text-2xl font-bold text-saffron-700 mb-2">{selectedService.title}</h3>
+                  <p className="text-gray-700 mb-4 text-center">{selectedService.description}</p>
+                  <ul className="space-y-2 mb-2">
+                    {selectedService.features.map((feature, idx) => (
+                      <li key={idx} className="flex items-center text-gray-700">
+                        <div className="w-2 h-2 bg-saffron-400 rounded-full mr-3"></div>
+                        {feature}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          )}
           
           <div className="text-center mt-12">
             <Link

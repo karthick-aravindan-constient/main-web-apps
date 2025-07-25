@@ -17,15 +17,15 @@ const PricingPage = () => {
         </div>
       </section>
 
-      {/* Basic Packages */}
+      {/* Day-One & Day Two-Dhaganam Packages */}
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-serif font-bold text-gray-900 mb-4">
-              Basic Service Packages
+              Day-One & Day Two-Dhaganam
             </h2>
             <p className="text-xl text-gray-600">
-              Essential services for immediate needs
+              Choose the right package for your family's immediate needs and rituals
             </p>
           </div>
           
@@ -33,48 +33,43 @@ const PricingPage = () => {
             {[
               {
                 title: 'Essential Care',
-                price: '₹15,000',
-                description: 'Basic immediate response and cremation services',
+                price: '₹18,000',
+                description: 'Covers all essential rituals and arrangements for the first two days',
                 features: [
                   'Body preparation & preservation',
+                  'All essential Vaideega Samangal',
                   'Transportation to crematorium',
                   'Basic cremation arrangements',
                   'Death certificate assistance',
-                  'Basic ritual materials',
-                  'Family coordination support'
+                  'Family coordination & support'
                 ],
                 popular: false
               },
               {
                 title: 'Complete Care',
-                price: '₹35,000',
-                description: 'Comprehensive service with traditional rituals',
+                price: '₹33,000',
+                description: 'Comprehensive service with traditional rituals and catering',
                 features: [
                   'All Essential Care services',
-                  'Certified Vedic priest',
-                  'Complete ritual materials',
-                  'Flower arrangements',
-                  'Photography/videography',
-                  'Catering for 50 people',
-                  'Obituary preparation',
-                  '13th day ceremony included'
+                  'Certified Vedic priest (Vadiyar)',
+                  'Catering for 20 people',
+                  'Assistance in immersion of Asthi'
                 ],
                 popular: true
               },
               {
                 title: 'Premium Care',
-                price: '₹65,000',
-                description: 'Luxury service with premium arrangements',
+                price: '₹60,000',
+                description: 'Luxury service with premium arrangements and VIP support',
                 features: [
                   'All Complete Care services',
-                  'Premium crematorium booking',
+                  'Premium slot booking in crematorium',
                   'Luxury transportation',
                   'Professional photography',
                   'Live streaming service',
-                  'Catering for 100 people',
-                  'Memorial arrangements',
+                  'Catering for 30 people',
                   'VIP family support',
-                  'Post-ceremony follow-up'
+                  'Flower arrangements'
                 ],
                 popular: false
               },
@@ -100,7 +95,7 @@ const PricingPage = () => {
                   <div className="space-y-3 mb-8">
                     {pkg.features.map((feature, idx) => (
                       <div key={idx} className="flex items-center text-gray-700">
-                        <Check className="w-5 h-5 text-green-600 mr-3 flex-shrink-0" />
+                        <div className="w-2 h-2 bg-green-400 rounded-full mr-3 flex-shrink-0"></div>
                         <span className="text-sm">{feature}</span>
                       </div>
                     ))}
@@ -110,7 +105,107 @@ const PricingPage = () => {
                       ? 'bg-gradient-to-r from-gold-600 to-saffron-600 text-white hover:from-gold-700 hover:to-saffron-700'
                       : 'bg-saffron-600 text-white hover:bg-saffron-700'
                   }`}>
-                    Choose Package
+                    Choose Plan
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* NRI Service Pricing (moved from NRIPage) */}
+      <section className="py-16 bg-gradient-to-br from-orange-50 to-amber-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl lg:text-4xl font-serif font-bold text-gray-900 mb-4">
+              NRI Service Pricing
+            </h2>
+            <p className="text-xl text-gray-600">
+              Transparent pricing for virtual participation and international coordination
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {[
+              {
+                title: 'Virtual Participation Only',
+                price: '$49',
+                currency: 'USD',
+                period: 'per ceremony',
+                features: [
+                  'HD Live Streaming',
+                  'Real-time Interaction',
+                  'Ceremony Recording',
+                  'Digital Certificate',
+                  'Basic Support'
+                ]
+              },
+              {
+                title: 'Virtual + Priest Kit',
+                price: '$149',
+                currency: 'USD',
+                period: 'per ceremony',
+                popular: true,
+                features: [
+                  'Everything in Virtual plan',
+                  'Sacred Materials Kit',
+                  'International Shipping',
+                  'Step-by-step Guide',
+                  'Video Instructions',
+                  'Premium Support'
+                ]
+              },
+              {
+                title: 'Complete NRI Package',
+                price: '$299',
+                currency: 'USD',
+                period: 'per ceremony',
+                features: [
+                  'Everything in Virtual + Kit',
+                  'Dedicated Coordinator',
+                  'Multiple Family Members',
+                  'Post-ceremony Report',
+                  'Astrological Consultation',
+                  '24/7 Support',
+                  'Annual Calendar Setup'
+                ]
+              },
+            ].map((plan, index) => (
+              <div
+                key={index}
+                className={`rounded-xl shadow-lg overflow-hidden animate-slide-up ${
+                  plan.popular 
+                    ? 'bg-gradient-to-br from-gold-50 to-saffron-50 border-2 border-gold-200' 
+                    : 'bg-white'
+                }`}
+                style={{ animationDelay: `${index * 0.1}s` }}
+              >
+                {plan.popular && (
+                  <div className="bg-gradient-to-r from-gold-500 to-saffron-500 text-white text-center py-2 font-semibold">
+                    Most Popular
+                  </div>
+                )}
+                <div className="p-8">
+                  <h3 className="text-2xl font-bold text-gray-900 mb-4">{plan.title}</h3>
+                  <div className="mb-6">
+                    <span className="text-4xl font-bold text-saffron-600">{plan.price}</span>
+                    <span className="text-gray-500 ml-1">{plan.currency} {plan.period}</span>
+                  </div>
+                  <div className="space-y-3 mb-8">
+                    {plan.features.map((feature, idx) => (
+                      <div key={idx} className="flex items-center text-gray-700">
+                        <div className="w-2 h-2 bg-green-400 rounded-full mr-3 flex-shrink-0"></div>
+                        <span className="text-sm">{feature}</span>
+                      </div>
+                    ))}
+                  </div>
+                  <button className={`w-full py-3 px-6 rounded-lg font-semibold transition-all duration-200 ${
+                    plan.popular
+                      ? 'bg-gradient-to-r from-gold-600 to-saffron-600 text-white hover:from-gold-700 hover:to-saffron-700'
+                      : 'bg-saffron-600 text-white hover:bg-saffron-700'
+                  }`}>
+                    Choose Plan
                   </button>
                 </div>
               </div>
@@ -131,7 +226,7 @@ const PricingPage = () => {
             </p>
           </div>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               {
                 ritual: '9th to 12th Day Ceremony',
@@ -157,6 +252,36 @@ const PricingPage = () => {
                 duration: '9th to 12th day Kariyams',
                 includes: ['All of Subham', 'Catering for 30', 'Gaya shradham Package',  'Flights from Major Metros', 'Gaya Shradam for two', 'Etc']
               },
+              // New 5th Tab
+              {
+                ritual: 'Online Shradha Services (Basic)',
+                price: '',
+                duration: '',
+                includes: [
+                  'HD Live Streaming',
+                  'Real-time Interaction with Vadiyar (Priest)',
+                  'Time zone adjustment',
+                  'Basic Support'
+                ]
+              },
+              // New 6th Tab
+              {
+                ritual: 'Online Shradha Services (Premium)',
+                price: '',
+                duration: '',
+                includes: [
+                  'All of basic',
+                  'Sacred Materials Kit',
+                  'International Shipping',
+                  'Step-by-step Guide',
+                  'Video Instructions',
+                  'Premium Support',
+                  'Dedicated Coordinator',
+                  'Multiple Family Members',
+                  '24/7 Support',
+                  'Annual Calendar Setup'
+                ]
+              },
             ].map((ritual, index) => (
               <div
                 key={index}
@@ -180,7 +305,23 @@ const PricingPage = () => {
         </div>
       </section>
 
+      {/* Subsidized Last Rites Plan */}
+      <section className="py-16 bg-gradient-to-br from-saffron-50 to-orange-50">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center animate-slide-up">
+            <h2 className="text-3xl font-serif font-bold text-saffron-700 mb-4">Dignity in Farewell: Subsidized Last Rites for the Underprivileged</h2>
+            <p className="text-lg text-gray-700 mb-4">
+              At Pitru Karma, we believe that every soul deserves a respectful and sacred farewell—regardless of financial background. Our Subsidized Last Rites Plan offers essential rituals and support services at a reduced cost for economically underprivileged families. From priest services to basic ritual materials and cremation support, we ensure every step is handled with dignity, compassion, and cultural reverence.
+            </p>
+            <p className="text-base text-gray-600 italic">
+              Eligibility criteria apply. Contact us to learn more or nominate someone in need.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Add-on Services */}
+      {/*
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
@@ -268,109 +409,7 @@ const PricingPage = () => {
           </div>
         </div>
       </section>
-
-      {/* Subscription Pricing Summary */}
-      <section className="py-16 bg-gradient-to-br from-orange-50 to-amber-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl lg:text-4xl font-serif font-bold text-gray-900 mb-4">
-              Annual Subscription Plans
-            </h2>
-            <p className="text-xl text-gray-600">
-              Save significantly with our prepaid annual packages
-            </p>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              {
-                plan: 'Essential Care',
-                price: '₹15,000',
-                savings: '20% OFF',
-                description: 'Basic immediate response and cremation services',
-                features: [
-                  'Body preparation assistance',
-                  'Transportation to crematorium',
-                  'Basic cremation arrangements and slots booking',
-                  'Death certificate assistance',
-                  'Basic ritual materials',
-                  'Family coordination support'
-                ]
-              },
-              {
-                plan: 'Complete Care',
-                price: '₹40,000',
-                savings: '30% OFF',
-                description: 'Comprehensive service with traditional rituals',
-                features: [
-                  'All Essential Care services',
-                  'Certified Vedic priest for performing last rights',
-                  'Complete ritual materials',
-                  'Catering for 30 people',
-                  'Assistance for rest of the rituals'
-                  
-                ],
-                popular: true
-              },
-              {
-                plan: 'Premium Care',
-                price: '₹65,000',
-                savings: '35% OFF',
-                description: 'Luxury service with premium arrangements',
-                features: [
-                  'All Complete Care services',
-                  'Luxury transportation',
-                  'Professional photography',
-                  'Live streaming service',
-                  'Dedicated RM for family support',
-                  'Post-ceremony follow-up for Masiyams and Annual kariyams'
-                ]
-              },
-            ].map((plan, index) => (
-              <div
-                key={index}
-                className={`rounded-xl shadow-lg overflow-hidden animate-slide-up ${
-                  plan.popular 
-                    ? 'bg-gradient-to-br from-gold-50 to-saffron-50 border-2 border-gold-200 transform scale-105' 
-                    : 'bg-white'
-                }`}
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                {plan.popular && (
-                  <div className="bg-gradient-to-r from-gold-500 to-saffron-500 text-white text-center py-2 font-semibold">
-                    Best Value
-                  </div>
-                )}
-                <div className="p-8">
-                  <h3 className="text-2xl font-bold text-gray-900 mb-2">{plan.plan}</h3>
-                  <div className="flex items-center mb-4">
-                    <span className="text-4xl font-bold text-saffron-600">{plan.price}</span>
-                    <span className="ml-3 bg-green-100 text-green-800 px-2 py-1 rounded-full text-sm font-semibold">
-                      {plan.savings}
-                    </span>
-                  </div>
-                  <p className="text-gray-600 mb-6">{plan.description}</p>
-                  <div className="space-y-3 mb-8">
-                    {plan.features.map((feature, idx) => (
-                      <div key={idx} className="flex items-center text-gray-700">
-                        <Check className="w-5 h-5 text-green-600 mr-3 flex-shrink-0" />
-                        <span className="text-sm">{feature}</span>
-                      </div>
-                    ))}
-                  </div>
-                  <button className={`w-full py-3 px-6 rounded-lg font-semibold transition-all duration-200 ${
-                    plan.popular
-                      ? 'bg-gradient-to-r from-gold-600 to-saffron-600 text-white hover:from-gold-700 hover:to-saffron-700'
-                      : 'bg-saffron-600 text-white hover:bg-saffron-700'
-                  }`}>
-                    Subscribe Now
-                  </button>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      */}
 
       {/* Payment & Policies */}
       <section className="py-16 bg-white">
@@ -427,16 +466,6 @@ const PricingPage = () => {
                 <div>
                   <h4 className="font-semibold text-gray-900 mb-2">Transparent Pricing</h4>
                   <p className="text-gray-600 text-sm">All prices include taxes. No hidden charges or surprise fees.</p>
-                </div>
-                
-                <div>
-                  <h4 className="font-semibold text-gray-900 mb-2">Flexible Payment Plans</h4>
-                  <p className="text-gray-600 text-sm">EMI options available for packages above ₹25,000. 0% interest for 3-6 months.</p>
-                </div>
-                
-                <div>
-                  <h4 className="font-semibold text-gray-900 mb-2">Refund Policy</h4>
-                  <p className="text-gray-600 text-sm">Full refund if service is cancelled 24 hours before scheduled time. Partial refunds for cancellations within 24 hours.</p>
                 </div>
                 
                 <div>

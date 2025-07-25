@@ -27,7 +27,7 @@ const Navigation = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-3">
             <img 
-              src="/WhatsApp Image 2025-06-25 at 11.21.29_07494c74.jpg" 
+              src="/logo.png" 
               alt="PITRU KARMA Logo" 
               className="w-14 h-14 object-contain"
             />
