@@ -203,6 +203,7 @@ const NRIPage = () => {
       </section>
 
       {/* Regional Support */}
+      {/*
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
@@ -283,8 +284,10 @@ const NRIPage = () => {
           </div>
         </div>
       </section>
+      */}
 
       {/* Pricing for NRI Services */}
+      {/*
       <section className="py-16 bg-gradient-to-br from-orange-50 to-amber-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
@@ -383,6 +386,7 @@ const NRIPage = () => {
           </div>
         </div>
       </section>
+      */}
 
       {/* Success Stories */}
       <section className="py-16 bg-white">
@@ -453,11 +457,15 @@ const NRIPage = () => {
             authenticity and devotion. Join thousands of NRI families worldwide.
           </p>
           <div className="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+            {/*
             <button className="inline-flex items-center px-8 py-4 bg-white text-saffron-700 font-semibold rounded-lg hover:bg-orange-50 transition-all duration-200 shadow-lg">
               <Video className="mr-2 w-5 h-5" />
               Schedule Virtual Consultation
             </button>
-            <button className="inline-flex items-center px-8 py-4 bg-transparent border-2 border-white text-white font-semibold rounded-lg hover:bg-white hover:text-saffron-700 transition-all duration-200">
+            */}
+            <button className="inline-flex items-center px-8 py-4 bg-transparent border-2 border-white text-white font-semibold rounded-lg hover:bg-white hover:text-saffron-700 transition-all duration-200"
+              onClick={() => window.open('https://wa.me/916381928351?text=I%20would%20like%20to%20speak%20with%20an%20NRI%20specialist.', '_blank')}
+            >
               <Users className="mr-2 w-5 h-5" />
               Speak with NRI Specialist
             </button>
