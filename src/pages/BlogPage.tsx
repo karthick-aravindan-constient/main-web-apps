@@ -602,40 +602,39 @@ const BlogPage = () => {
           </div>
         </div>
       </section>
-    </div>
-    {/* Modal Popup for Blog Articles */}
-    {selectedArticle && (
-      <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-60">
-        <div className="bg-white rounded-xl shadow-2xl max-w-lg w-full p-6 relative animate-fade-in">
-          <button
-            className="absolute top-4 right-4 text-gray-500 hover:text-saffron-700 text-2xl font-bold"
-            onClick={() => setSelectedArticle(null)}
-            aria-label="Close"
-          >
-            &times;
-          </button>
-          <div className="flex flex-col items-center">
-            <img
-              src={selectedArticle.image}
-              alt={selectedArticle.title}
-              className="w-full max-w-xs h-auto object-contain rounded-lg mb-4"
-            />
-            <h3 className="text-2xl font-bold text-saffron-700 mb-2">{selectedArticle.title}</h3>
-            <p className="text-gray-700 mb-2 text-center">{selectedArticle.excerpt}</p>
-            <p className="text-gray-600 mb-4 text-center italic">{selectedArticle.content}</p>
-            <div className="flex flex-wrap justify-center gap-4 text-sm text-gray-500 mb-2">
-              <span><User className="inline w-4 h-4 mr-1" />{selectedArticle.author}</span>
-              <span><Calendar className="inline w-4 h-4 mr-1" />{selectedArticle.date}</span>
-              <span><Clock className="inline w-4 h-4 mr-1" />{selectedArticle.readTime}</span>
-              <span><Eye className="inline w-4 h-4 mr-1" />{selectedArticle.views}</span>
+      {/* Modal Popup for Blog Articles */}
+      {selectedArticle && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-60">
+          <div className="bg-white rounded-xl shadow-2xl max-w-lg w-full p-6 relative animate-fade-in">
+            <button
+              className="absolute top-4 right-4 text-gray-500 hover:text-saffron-700 text-2xl font-bold"
+              onClick={() => setSelectedArticle(null)}
+              aria-label="Close"
+            >
+              &times;
+            </button>
+            <div className="flex flex-col items-center">
+              <img
+                src={selectedArticle.image}
+                alt={selectedArticle.title}
+                className="w-full max-w-xs h-auto object-contain rounded-lg mb-4"
+              />
+              <h3 className="text-2xl font-bold text-saffron-700 mb-2">{selectedArticle.title}</h3>
+              <p className="text-gray-700 mb-2 text-center">{selectedArticle.excerpt}</p>
+              <p className="text-gray-600 mb-4 text-center italic">{selectedArticle.content}</p>
+              <div className="flex flex-wrap justify-center gap-4 text-sm text-gray-500 mb-2">
+                <span><User className="inline w-4 h-4 mr-1" />{selectedArticle.author}</span>
+                <span><Calendar className="inline w-4 h-4 mr-1" />{selectedArticle.date}</span>
+                <span><Clock className="inline w-4 h-4 mr-1" />{selectedArticle.readTime}</span>
+                <span><Eye className="inline w-4 h-4 mr-1" />{selectedArticle.views}</span>
+              </div>
+              <span className="bg-saffron-100 text-saffron-800 px-3 py-1 rounded-full text-xs font-medium mt-2">{selectedArticle.category}</span>
             </div>
-            <span className="bg-saffron-100 text-saffron-800 px-3 py-1 rounded-full text-xs font-medium mt-2">{selectedArticle.category}</span>
           </div>
         </div>
-      </div>
-    )}
-  </div>
-);
+      )}
+    </div>
+  );
 };
 
 export default BlogPage;
