@@ -29,33 +29,16 @@ const AboutPage = () => {
               <h2 className="text-3xl font-serif font-bold text-gray-900 mb-6">Our Founding Story</h2>
               <div className="space-y-4 text-gray-700 leading-relaxed">
                 <p>
-                  Pitru Karma was founded by Srikanth Rengarajan- With 29+ Years of Business 
-                  Leadership and corporate experience across India, Middle East & Asia-Pacific, 
-                  he is passionate about leveraging technology to drive this new venture with 
-                  compassion. He has strong capability in understanding customer pain points and 
-                  crafting tailored, high-impact solutions.
+                  PITRU KARMA was formed from a deeply personal experience - the realization that in our most vulnerable moments, families need more than just service; they need compassion, cultural understanding, and spiritual guidance.
                 </p>
                 <p>
-                  He founded PITRU KARMA from a deeply personal experience - 
-                  the realization that in our most vulnerable moments, 
-                  families need more than just service; they need compassion, 
-                  cultural understanding, and spiritual guidance.
+                  Founded in Chennai with the vision of bridging traditional Hindu rituals with modern convenience, we have become the trusted partner for thousands of families across India and the global Hindu diaspora.
                 </p>
                 <p>
-                  Founded in Chennai with the vision of bridging traditional 
-                  Hindu rituals with modern convenience, we have become the
-                  trusted partner for thousands of families across India and
-                   the global Hindu diaspora.
+                  Our name, PITRU KARMA, reflects our core belief - that serving the departed and their families is not just a profession, but a sacred duty that connects us to the eternal cycle of life, death, and spiritual liberation.
                 </p>
                 <p>
-                  Our name, PITRU KARMA, reflects our core belief - that serving
-                   the departed and their families is not just a profession, 
-                   but a sacred duty that connects us to the eternal cycle of
-                    life, death, and spiritual liberation.
-                </p>
-                <p>
-                  Today, we stand as Chennai's most trusted after-death care
-                  service, serving families with the same devotion we would offer our own loved ones.
+                  Today, we stand as Chennai's most trusted after-death care service, serving families with the same devotion we would offer our own loved ones.
                 </p>
               </div>
             </div>

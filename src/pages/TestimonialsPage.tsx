@@ -405,15 +405,16 @@ const TestimonialsPage = () => {
             Your feedback helps us serve families better and guides others in their time of need. 
             We value every review and testimonial.
           </p>
-          <div className="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
-            <button className="inline-flex items-center px-8 py-4 bg-white text-saffron-700 font-semibold rounded-lg hover:bg-orange-50 transition-all duration-200 shadow-lg">
+          <div className="flex justify-center">
+            <a 
+              href="https://www.google.com/search?q=PITRU+KARMA+Chennai+reviews"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center px-8 py-4 bg-white text-saffron-700 font-semibold rounded-lg hover:bg-orange-50 transition-all duration-200 shadow-lg"
+            >
               <Star className="mr-2 w-5 h-5" />
-              Write a Review
-            </button>
-            <button className="inline-flex items-center px-8 py-4 bg-transparent border-2 border-white text-white font-semibold rounded-lg hover:bg-white hover:text-saffron-700 transition-all duration-200">
-              <Heart className="mr-2 w-5 h-5" />
-              Share Your Story
-            </button>
+              Write a Google Review
+            </a>
           </div>
         </div>
       </section>

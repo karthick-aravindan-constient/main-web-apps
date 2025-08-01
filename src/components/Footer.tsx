@@ -32,12 +32,10 @@ const Footer = () => {
             <div className="space-y-2">
               {[
                 { name: 'Our Services', path: '/services' },
-                { name: 'Subscription Plans', path: '/subscriptions' },
                 { name: 'NRI Services', path: '/nri-services' },
                 { name: 'Pricing', path: '/pricing' },
                 { name: 'About Us', path: '/about' },
                 { name: 'Testimonials', path: '/testimonials' },
-                { name: 'Vendor Registration', path: '/vendor-registration' },
               ].map((link) => (
                 <Link
                   key={link.name}
@@ -119,12 +117,6 @@ const Footer = () => {
               </Link>
               <Link to="/terms" className="hover:text-gold-200 transition-colors duration-200">
                 Terms of Service
-              </Link>
-              <Link to="/blog" className="hover:text-gold-200 transition-colors duration-200">
-                Blog & Resources
-              </Link>
-              <Link to="/admin" className="hover:text-gold-200 transition-colors duration-200">
-                Admin Portal
               </Link>
             </div>
           </div>
