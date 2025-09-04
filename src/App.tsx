@@ -1,5 +1,6 @@
-import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { useEffect } from 'react';
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { trackPageView } from './lib/analytics';
 import Navigation from './components/Navigation';
 import Footer from './components/Footer';
 import { FloatingWhatsApp } from './components/WhatsAppCTA';
@@ -18,9 +19,21 @@ import MahalayaSraddhamPage from './pages/MahalayaSraddhamPage';
 import PrivacyPage from './pages/PrivacyPage';
 import TermsPage from './pages/TermsPage';
 
+// Component to track page views
+const PageTracker = () => {
+  const location = useLocation();
+
+  useEffect(() => {
+    trackPageView(location.pathname + location.search);
+  }, [location]);
+
+  return null;
+};
+
 function App() {
   return (
     <Router>
+      <PageTracker />
       <div className="min-h-screen bg-gradient-to-br from-orange-50 to-amber-50">
         <Navigation />
         <main>

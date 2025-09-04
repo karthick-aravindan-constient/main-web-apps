@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
-import { Calendar, Clock, Users, MapPin, Star, Heart, CheckCircle, Phone, MessageCircle, Home, CreditCard, Play } from 'lucide-react';
+import { useState } from 'react';
+import { Calendar, Clock, Users, MapPin, Star, Heart, CheckCircle, Phone, MessageCircle, Home, CreditCard } from 'lucide-react';
 import WhatsAppCTA from '../components/WhatsAppCTA';
+import { trackPaymentClick, trackWhatsAppClick, trackMahalayaSraddhamInterest } from '../lib/analytics';
 
 type ThithiDate = {
   date: string;
@@ -104,6 +105,10 @@ const MahalayaSraddhamPage = () => {
               href="https://rzp.io/rzp/83Ssa4VN"
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => {
+                trackPaymentClick('mahalaya_sraddham_hero');
+                trackMahalayaSraddhamInterest();
+              }}
               className="inline-flex items-center px-8 py-4 bg-gradient-to-r from-saffron-600 to-gold-600 text-white font-semibold rounded-lg hover:from-saffron-700 hover:to-gold-700 transition-all duration-200 shadow-lg"
             >
               <span className="mr-2">Book Mahalaya Sraddham</span>
@@ -112,6 +117,7 @@ const MahalayaSraddhamPage = () => {
             <WhatsAppCTA 
               className="inline-flex items-center px-8 py-4  text-saffron-700 font-semibold rounded-lg border-2 border-saffron-300 hover:bg-saffron-50 transition-all duration-200"
               message="🙏 I'm interested in Mahalaya Sraddham services for 2025. Please provide more details."
+              onClick={() => trackWhatsAppClick('mahalaya_sraddham_hero')}
             >
               <Phone className="mr-2 w-5 h-5" />
               Call: +91 6381 928 351
@@ -295,6 +301,7 @@ const MahalayaSraddhamPage = () => {
                   href="https://rzp.io/rzp/83Ssa4VN"
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackPaymentClick('mahalaya_sraddham_payment_section')}
                   className="w-full mt-6 inline-flex items-center justify-center px-6 py-4 bg-gradient-to-r from-saffron-600 to-gold-600 text-white font-semibold rounded-lg hover:from-saffron-700 hover:to-gold-700 transition-all duration-200 shadow-lg"
                 >
                   <CreditCard className="mr-2 w-5 h-5" />
@@ -423,6 +430,7 @@ const MahalayaSraddhamPage = () => {
               href="https://rzp.io/rzp/83Ssa4VN"
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() => trackPaymentClick('mahalaya_sraddham_cta')}
               className="inline-flex items-center px-8 py-4 bg-white text-saffron-700 font-semibold rounded-lg hover:bg-orange-50 transition-all duration-200 shadow-lg"
             >
               <CreditCard className="mr-2 w-5 h-5" />
@@ -474,6 +482,7 @@ const MahalayaSraddhamPage = () => {
                   href="https://rzp.io/rzp/83Ssa4VN"
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackPaymentClick(`mahalaya_sraddham_modal_${selectedService.title.toLowerCase().replace(/\s+/g, '_')}`)}
                   className="w-full inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-saffron-600 to-gold-600 text-white font-semibold rounded-lg hover:from-saffron-700 hover:to-gold-700 transition-all duration-200 shadow-lg"
                 >
                   <CreditCard className="mr-2 w-5 h-5" />

@@ -5,16 +5,21 @@ interface WhatsAppCTAProps {
   message?: string;
   className?: string;
   children?: React.ReactNode;
+  onClick?: () => void;
 }
 
 const WhatsAppCTA: React.FC<WhatsAppCTAProps> = ({ 
   message = "Hello PITRU KARMA, I need assistance with funeral/ritual services.",
   className = "",
-  children
+  children,
+  onClick
 }) => {
   const whatsappNumber = import.meta.env.VITE_WHATSAPP_NUMBER || "916381928351";
   
   const handleWhatsAppClick = () => {
+    if (onClick) {
+      onClick();
+    }
     const encodedMessage = encodeURIComponent(message);
     const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
     window.open(whatsappUrl, '_blank');
