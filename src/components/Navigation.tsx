@@ -15,6 +15,7 @@ const Navigation = () => {
     { name: 'Network', path: '/network' },
     { name: 'Pricing', path: '/pricing' },
     { name: 'Testimonials', path: '/testimonials' },
+    { name: 'Mahalaya Sraddham', path: '/mahalaya-sraddham' },
     // { name: 'Blog', path: '/blog' },
     // { name: 'Contact', path: '/contact' },
   ];

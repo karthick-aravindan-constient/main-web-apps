@@ -1,5 +1,4 @@
-import React from 'react';
-import { Check, Star, Phone, Calendar, Users, Gift } from 'lucide-react';
+import { Phone, Calendar, CreditCard } from 'lucide-react';
 
 const PricingPage = () => {
   return (
@@ -100,13 +99,19 @@ const PricingPage = () => {
                       </div>
                     ))}
                   </div>
-                  <button className={`w-full py-3 px-6 rounded-lg font-semibold transition-all duration-200 ${
-                    pkg.popular
-                      ? 'bg-gradient-to-r from-gold-600 to-saffron-600 text-white hover:from-gold-700 hover:to-saffron-700'
-                      : 'bg-saffron-600 text-white hover:bg-saffron-700'
-                  }`}>
+                  <a
+                    href="https://rzp.io/rzp/83Ssa4VN"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`w-full py-3 px-6 rounded-lg font-semibold transition-all duration-200 inline-flex items-center justify-center ${
+                      pkg.popular
+                        ? 'bg-gradient-to-r from-gold-600 to-saffron-600 text-white hover:from-gold-700 hover:to-saffron-700'
+                        : 'bg-saffron-600 text-white hover:bg-saffron-700'
+                    }`}
+                  >
+                    <CreditCard className="mr-2 w-4 h-4" />
                     Choose Plan
-                  </button>
+                  </a>
                 </div>
               </div>
             ))}

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Phone, Calendar, Users, Heart, Star, Clock, Shield, MessageCircle } from 'lucide-react';
+import { ArrowRight, Phone, Calendar, Users, Heart, Star, Clock, Shield, MessageCircle, CheckCircle, CreditCard } from 'lucide-react';
 import WhatsAppCTA from '../components/WhatsAppCTA';
 
 type Service = {
@@ -207,6 +207,96 @@ const HomePage = () => {
               View All Services
               <ArrowRight className="ml-2 w-5 h-5" />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Mahalaya Sraddham Special Section */}
+      <section className="py-16 bg-gradient-to-br from-orange-50 to-amber-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-white rounded-xl shadow-lg p-8 lg:p-12">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+              <div>
+                <div className="mb-4">
+                  <span className="inline-flex items-center px-4 py-2 bg-saffron-100 text-saffron-800 rounded-full text-sm font-medium">
+                    <Calendar className="w-4 h-4 mr-2" />
+                    September 8-21, 2025
+                  </span>
+                </div>
+                <h2 className="text-3xl lg:text-4xl font-serif font-bold text-gray-900 mb-6">
+                  Mahalaya Śrāddham 2025
+                  <span className="block text-xl text-saffron-600 mt-2">
+                    पितृ पक्ष - Sacred Ancestral Worship
+                  </span>
+                </h2>
+                <p className="text-lg text-gray-600 mb-6 leading-relaxed">
+                  A simplified alternative to traditional Parvana Śrāddha. Perform sacred offerings 
+                  to Brahmins with complete Vedic accuracy. Duration: 20-30 minutes.
+                </p>
+                <div className="space-y-3 mb-6">
+                  <div className="flex items-center space-x-3">
+                    <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0" />
+                    <span className="text-gray-700">At your home with expert Vadhiyar guidance</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0" />
+                    <span className="text-gray-700">At sacred Theerthams near your home</span>
+                  </div>
+                  <div className="flex items-center space-x-3">
+                    <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0" />
+                    <span className="text-gray-700">Remote participation for NRI families</span>
+                  </div>
+                </div>
+                <div className="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+                  <Link
+                    to="/mahalaya-sraddham"
+                    className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-saffron-600 to-gold-600 text-white font-semibold rounded-lg hover:from-saffron-700 hover:to-gold-700 transition-all duration-200 shadow-lg"
+                  >
+                    <Calendar className="mr-2 w-5 h-5" />
+                    Learn More
+                    <ArrowRight className="ml-2 w-5 h-5" />
+                  </Link>
+                  <a
+                    href="https://rzp.io/rzp/83Ssa4VN"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center px-6 py-3 bg-white text-saffron-700 font-semibold rounded-lg border-2 border-saffron-600 hover:bg-saffron-50 transition-all duration-200 shadow-lg"
+                  >
+                    <CreditCard className="mr-2 w-5 h-5" />
+                    Book Now
+                  </a>
+                </div>
+              </div>
+              <div className="text-center">
+                <div className="mb-6">
+                  <div className="relative rounded-xl overflow-hidden shadow-lg mb-4">
+                    <iframe
+                      width="100%"
+                      height="200"
+                      src="https://www.youtube.com/embed/U96SHP8dfrM"
+                      title="Mahalaya Sraddham Services - PITRU KARMA"
+                      frameBorder="0"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      allowFullScreen
+                      className="rounded-xl"
+                    ></iframe>
+                  </div>
+                  <p className="text-sm text-gray-600 mb-4">
+                    Watch our guide to understand the sacred Mahalaya Sraddham process
+                  </p>
+                </div>
+                <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-r from-saffron-100 to-gold-100 rounded-full mb-4">
+                  <Star className="w-8 h-8 text-saffron-600" />
+                </div>
+                <h3 className="text-xl font-bold text-gray-900 mb-3">Sacred Dates</h3>
+                <p className="text-gray-600 mb-3 text-sm">
+                  September 8-21, 2025 (Mahalaya Amavasya)
+                </p>
+                <div className="text-xs text-saffron-600 font-medium">
+                  Limited slots available
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
