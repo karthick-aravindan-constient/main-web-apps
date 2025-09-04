@@ -1,4 +1,4 @@
-# Pitru Karma Website - version 0.1.3
+# Pitru Karma Website - version 0.1.4
 
 A comprehensive Hindu funeral and ritual management service website built with React and TypeScript.
 
