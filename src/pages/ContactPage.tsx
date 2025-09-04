@@ -110,7 +110,7 @@ const ContactPage = () => {
                     <h3 className="text-lg font-semibold text-gray-900 mb-1">Email Support</h3>
                     <p className="text-gray-600 mb-2">Detailed inquiries and documentation</p>
                     <div className="space-y-1">
-                      <p className="font-semibold text-blue-600">care@pitrukarma.com</p>
+                      <p className="font-semibold text-blue-600">care@pitrukarma.in</p>
                       <p className="text-gray-500 text-sm">Response within 2 hours</p>
                     </div>
                   </div>

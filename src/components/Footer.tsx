@@ -85,7 +85,7 @@ const Footer = () => {
                 <Mail size={16} className="text-blue-400" />
                 <div>
                   <p className="text-orange-200">Email</p>
-                  <p className="font-semibold">care@pitrukarma.com</p>
+                  <p className="font-semibold">care@pitrukarma.in</p>
                 </div>
               </div>
               <div className="flex items-center space-x-3">
