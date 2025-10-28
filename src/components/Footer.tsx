@@ -34,7 +34,6 @@ const Footer = () => {
                 { name: 'Our Services', path: '/services' },
                 { name: 'NRI Services', path: '/nri-services' },
                 { name: 'Pricing', path: '/pricing' },
-                { name: 'Mahalaya Sraddham', path: '/mahalaya-sraddham' },
                 { name: 'About Us', path: '/about' },
                 { name: 'Testimonials', path: '/testimonials' },
               ].map((link) => (

@@ -42,9 +42,6 @@ export const trackVideoPlay = (videoTitle: string) => {
   trackEvent('video_play', 'engagement', videoTitle);
 };
 
-export const trackMahalayaSraddhamInterest = () => {
-  trackEvent('mahalaya_sraddham_interest', 'conversion', 'mahalaya_sraddham_2025');
-};
 
 // Track form submissions
 export const trackFormSubmission = (formName: string) => {
